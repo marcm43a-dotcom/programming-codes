@@ -1,0 +1,5 @@
+print(45 >= 11)
+print(str(2325))
+print(tuple("I Love EVSUTC!"))
+print(float(375))
+print(int(54324.6754))

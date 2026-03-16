@@ -1,0 +1,11 @@
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+gender = input("Enter your gender M/F: ")
+mobile_number = input("Enter your mobile number: ")
+email = input("Enter your email address: ")
+
+print("Your Name: ", name)
+print("Your Age: ", age)
+print("Your Gender: ", gender)
+print("Your Mobile Number: ", mobile_number)
+print("Your Email Address: ", email)
